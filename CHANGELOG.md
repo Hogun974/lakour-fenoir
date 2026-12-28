@@ -5,6 +5,11 @@ Deux numéros de version avancent ensemble : celui du **système** `lakour-survi
 publication GitHub (étiquette `v<version du système>`) emporte le tout. Le moteur commun `lakour-mj-ia` a son propre journal
 dans [son dépôt](https://github.com/Hogun974/lakour-mj-ia).
 
+## Système 0.3.1 · Contenu 0.4.1 — 28 décembre 2026
+
+- **Foundry 14.371** : contenu validé avec les schémas de cette version.
+- Moteur MJ IA 0.50.0.
+
 ## Système 0.3.0 · Contenu 0.4.0 — 17 novembre 2026
 
 Douze chantiers portés du jeu vidéo Fénoir 3D, réécrits pour une table : rien en temps réel, tout passe par le MJ et les dés.

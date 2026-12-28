@@ -79,9 +79,9 @@ Le contrat entre les pièces : [`docs/survie-contrat.md`](docs/survie-contrat.md
 - **En solo** : un humain avec le MJ IA, et des compagnons IA s'il le veut (le pilote automatique du moteur laisse même la
   partie continuer avec les seuls compagnons). **En groupe** : des humains et un MJ humain, sans aucune IA. **Mixte** : 1 à 5
   humains complétés par des compagnons IA, menés par le MJ IA ou par un MJ humain.
-- **Foundry VTT v14** (vérifié avec la 14.370). Aucun système de jeu à acheter, aucun contenu payant : le système est fourni
+- **Foundry VTT v14** (vérifié avec la 14.371). Aucun système de jeu à acheter, aucun contenu payant : le système est fourni
   ici, et tout ce qu'il faut pour jouer avec.
-- Le module **MJ IA** (`lakour-mj-ia`, **0.46.0** ou plus, la version du sous-module) est **requis pour le coffre** :
+- Le module **MJ IA** (`lakour-mj-ia`, **0.50.0** ou plus, la version du sous-module) est **requis pour le coffre** :
   c'est lui qui scelle l'état réel du monde (hordes, infestation, ce qui reste à piller, ce qui s'est passé hors de vue)
   et le garde hors des navigateurs des joueurs. Sans clé d'IA, il ne coûte rien et ne contacte personne. Sans lui, le
   système marche, mais le monde réel est gardé en clair dans les réglages du monde, et le MJ en est prévenu en permanence

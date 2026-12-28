@@ -85,9 +85,9 @@ The contract between the pieces: [`docs/survie-contrat.md`](docs/survie-contrat.
 - **Solo**: one human with the AI GM, and AI companions if wanted (the engine's autopilot even lets the game go on with the
   companions alone). **As a group**: humans and a human GM, no AI at all. **Mixed**: 1 to 5 humans completed by AI
   companions, run by the AI GM or by a human GM.
-- **Foundry VTT v14** (verified with 14.370). No game system to buy, no paid content: the system is provided here, with
+- **Foundry VTT v14** (verified with 14.371). No game system to buy, no paid content: the system is provided here, with
   everything needed to play.
-- The **AI GM module** (`lakour-mj-ia`, **0.46.0** or later, the submodule's version) is **required for the vault**: it
+- The **AI GM module** (`lakour-mj-ia`, **0.50.0** or later, the submodule's version) is **required for the vault**: it
   seals the real state of the world (hordes, infestation, what is left to loot, what happened out of sight) and keeps it
   out of the players' browsers. Without an AI key it costs nothing and contacts nobody. Without the module, the system
   works, but the real world is kept in the clear in the world settings, and the GM is warned permanently ("players can

@@ -28,7 +28,7 @@ full rules are in the game itself (the **Fénoir — Player's guide** journal); 
 
 ## 1. What you need
 
-- **Foundry VTT v14**, with a licence. Fénoir is verified with **14.370**; a later v14 should work, v13 will not.
+- **Foundry VTT v14**, with a licence. Fénoir is verified with **14.371**; a later v14 should work, v13 will not.
 - A Foundry server your players can reach (at home with the port open, or with a host). To try it alone, Foundry on your
   own computer is enough.
 - **Nothing to buy**: the game system, the content and the AI GM engine are free and provided here.

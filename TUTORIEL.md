@@ -29,7 +29,7 @@ faut pour commencer.
 
 ## 1. Ce qu'il faut
 
-- **Foundry VTT v14**, avec une licence. Fénoir est vérifié avec la **14.370** ; une version 14 plus récente devrait
+- **Foundry VTT v14**, avec une licence. Fénoir est vérifié avec la **14.371** ; une version 14 plus récente devrait
   convenir, une v13 non.
 - Un serveur Foundry que vos joueurs peuvent joindre (chez vous avec le port ouvert, ou chez un hébergeur). Pour un essai
   seul, Foundry sur votre ordinateur suffit.
